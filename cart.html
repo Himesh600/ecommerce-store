@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <h1 class="logo" onclick="window.location.href='index.html'">My Store</h1>
+
+  <div class="cart-icon" onclick="window.location.href='cart.html'">
+  <img src="images/carticon.png" alt="cart">
+  <span id="cartCount">0</span>
+  </div>
+</header>
+
+<main class="cart-page">
+
+  <h2 class="section-title">Your Cart</h2>
+
+  <div class="cart-container">
+
+    <!-- LEFT: ITEMS -->
+    <div id="cartItems" class="cart-items"></div>
+
+    <!-- RIGHT: SUMMARY -->
+    <div class="cart-summary">
+      <h3>Order Summary</h3>
+      <p id="total"></p>
+
+      <button onclick="window.location.href='checkout.html'">
+        Proceed to Checkout
+      </button>
+
+      <button onclick="window.location.href='index.html'" class="secondary">
+        Continue Shopping
+      </button>
+    </div>
+
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
